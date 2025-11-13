@@ -1,0 +1,5 @@
+<h1>Dashboard</h1>
+<a matButton="tonal" routerLink="">Vai Alla Pagina Inziale</a>
+<app-form (output_form_event)="ricevi_evento($event)" />
+<app-tabella (filtro)="ricevo_evento()"/>
+<p>{{ricevo_evento()}}</p>

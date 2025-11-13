@@ -1,0 +1,23 @@
+ .form-card {
+  max-width: 500px;
+  margin: 60px auto;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.full-width {
+  width: 100%;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 16px;
+  font-weight: 500;
+}
+
+button {
+  align-self: flex-end;
+  margin-top: 12px;
+} 

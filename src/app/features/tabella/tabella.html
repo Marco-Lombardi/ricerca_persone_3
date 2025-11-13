@@ -1,0 +1,57 @@
+
+
+<table mat-table [dataSource]="dataSource" class="mat-elevation-z8">
+
+  <!-- Position Column -->
+  <ng-container matColumnDef="stato_nascita">
+    <th mat-header-cell *matHeaderCellDef> Stato Di Nascita </th>
+    <td mat-cell *matCellDef="let element"> {{element.stato_nascita}} </td>
+  </ng-container>
+
+  <!-- Name Column -->
+  <ng-container matColumnDef="luogo_nascita">
+    <th mat-header-cell *matHeaderCellDef> Luogo Di Nascita </th>
+    <td mat-cell *matCellDef="let element"> {{element.luogo_nascita}} </td>
+  </ng-container>
+
+  <!-- Weight Column -->
+  <ng-container matColumnDef="residenza">
+    <th mat-header-cell *matHeaderCellDef> Residenza </th>
+    <td mat-cell *matCellDef="let element"> {{element.residenza}} </td>
+  </ng-container>
+
+  <!-- Symbol Column -->
+  <ng-container matColumnDef="professione">
+    <th mat-header-cell *matHeaderCellDef> Professione </th>
+    <td mat-cell *matCellDef="let element"> {{element.professione}} </td>
+  </ng-container>
+
+  <ng-container matColumnDef="numero_telefono">
+    <th mat-header-cell *matHeaderCellDef> Numero di Telefono </th>
+    <td mat-cell *matCellDef="let element"> {{element.numero_telefono}} </td>
+  </ng-container>
+
+  <ng-container matColumnDef="referente">
+    <th mat-header-cell *matHeaderCellDef> Referente </th>
+    <td mat-cell *matCellDef="let element"> {{element.referente}} </td>
+  </ng-container>
+
+  <ng-container matColumnDef="titolo_studio">
+    <th mat-header-cell *matHeaderCellDef> Titolo di Studio </th>
+    <td mat-cell *matCellDef="let element"> {{element.titolo_studio}} </td>
+  </ng-container>
+
+  <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+  <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
+</table>
+
+
+
+
+
+
+
+
+
+
+
